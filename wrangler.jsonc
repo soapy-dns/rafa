@@ -4,5 +4,6 @@
   "pages_build_output_dir": "./dist",
   "compatibility_date": "2026-12-31",
   "preview_urls": true,
-  "previews": {}
+  "previews": {},
+  "main": "src/index.ts"
 }
