@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colours */
+     --color-primary: hsl(173, 88%, 26%);
+    --color-primary-foreground: hsl(198, 56%, 96%);
+
+
+
+    --color-secondary: hsl(158, 54%, 47%);
+    --color-secondary-foreground: hsl(158, 54%, 66%);
+
+    --color-muted: hsl(223, 57%, 95%);  
+
+    --color-accent: hsl(36, 75%, 59%);
+    --color-accent-foreground: hsl(36, 75%, 15%);
+
+  /* Typography */
+  --font-sans: "Inter", sans-serif;
+  --font-heading: "Poppins", sans-serif;
+
+  /* Custom breakpoints */
+  --breakpoint-3xl: 120rem;
+
+  /* Custom shadows */
+  --shadow-card: 0 4px 20px rgb(0 0 0 / 0.08);
+
+  /* Custom border radius */
+  --radius-card: 1rem;
+}
