@@ -5,5 +5,7 @@
   "compatibility_date": "2026-12-31",
   "preview_urls": true,
   "previews": {},
-  "main": "src/index.ts"
+  "assets": {
+    "directory": "./dist"
+  }
 }
