@@ -7,9 +7,8 @@ import StandardLayout from "./layouts/StandardLayout"
 
 function App() {
   // const [count, setCount] = useState(0)
-
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50">
+    <div className="min-h-screen flex flex-col bg-gray-50 font-sans">
       <Header />
 
       <StandardLayout />
